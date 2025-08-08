@@ -20,3 +20,10 @@ AOS animations
 NPM packages
 
 npm install firebase react-router react-icons react-helmet-async aos sweetalert2
+
+
+## Getting started (local)
+1. **Clone**
+   ```bash
+   git clone https://github.com/naafiisaa/eventa.git
+   cd eventa
