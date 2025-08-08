@@ -1,0 +1,68 @@
+[  {
+    "id": 1,
+    "name": "Dhaka Tech Conference 2025",
+    "category": "Tech",
+    "date": "2025-06-10",
+    "location": "Bangabandhu International Conference Center, Dhaka",
+    "entryFee": "Free",
+    "organizer": "Bangladesh Tech Society",
+    "description": "A gathering of tech enthusiasts, startups, and developers discussing innovation and future tech in Bangladesh.",
+    "thumbnail": "https://i.ibb.co/rRn7MNYK/image.png"
+  },
+  {
+    "id": 2,
+    "name": "Chattogram Art Expo",
+    "category": "Art",
+    "date": "2025-06-15",
+    "location": "Zilla Shilpakala Academy, Chattogram",
+    "entryFee": "৳100",
+    "organizer": "Chattogram Fine Arts Association",
+    "description": "A celebration of traditional and contemporary Bangladeshi art. Paintings, installations, and live performance art.",
+    "thumbnail": " https://i.ibb.co/4gM3XRRD/image.png"
+
+  },
+  {
+    "id": 3,
+    "name": "Sylhet Startup Workshop",
+    "category": "Tech",
+    "date": "2025-06-20",
+    "location": "Sylhet IT Park",
+    "entryFee": "৳200",
+    "organizer": "Sylhet Innovation Hub",
+    "description": "Hands-on startup mentorship and funding advice for young entrepreneurs from Bangladesh.",
+    "thumbnail": "https://i.ibb.co/BVtkr5Gm/2.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rajshahi Heritage Festival",
+    "category": "Cultural",
+    "date": "2025-06-25",
+    "location": "Rajshahi College Grounds",
+    "entryFee": "৳50",
+    "organizer": "Rajshahi Cultural Board",
+    "description": "  Local handicrafts and cuisine in a grand celebration of Rajshahi's culture and tradition.",
+    "thumbnail": "https://i.ibb.co/GfPxryQj/a1-1.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Dhaka Youth Football League",
+    "category": "Sports",
+    "date": "2025-06-30",
+    "location": "Army Stadium, Dhaka",
+    "entryFee": "৳150",
+    "organizer": "Bangladesh Football Federation",
+    "description": "Top school and college teams compete in Dhaka's most exciting youth football tournament.",
+    "thumbnail": "https://i.ibb.co/0y8XYJ29/images-q-tbn-ANd9-Gc-Tl59-Ja-Hpjpa-NX-Qs-ITJenr-Sjxo-Qe-LPdcvjjg-s.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Barisal Literature Fair",
+    "category": "Art",
+    "date": "2025-07-05",
+    "location": "Barisal University Campus",
+    "entryFee": "Free",
+    "organizer": "Barisal Writers' Association",
+    "description": "Literature panels, poetry readings, and book fairs celebrating Bengali literature and authors.",
+    "thumbnail": "https://i.ibb.co/zh9n69sc/image.png"
+  }
+]
